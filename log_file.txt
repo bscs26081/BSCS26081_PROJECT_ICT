@@ -1,0 +1,217 @@
+Task 1: Create your GitHub repository
+
+• What I did: 
+I logged in my GitHub account and  clicked the repository and created a new one as i was tought in previous labs.
+
+• Settings or values used:
+I kept the Readme On
+
+• Problems and fixes: 
+Does not Face any Problem
+
+• Result: 
+My Repository Was Online At the end
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 2: Create a text file for your API keys
+
+
+• What I did: 
+Opened a note pad for storing Api keys
+
+• Settings or values used: 
+Renamed The Text file with Api_keys.txt and Saved it
+
+• Problems and fixes: 
+Does not face any Problem
+
+• Result: 
+At the end of this task i have a test file to store my api keys
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 3: Create a Groq account and get an API key
+
+• What I did:
+ went to console.grok.com and signed up. clicked on the left menu and created and api key copied it and paste in the txt file to store for later use
+
+• Settings or values used:
+ No Setting or Values were used 
+
+• Problems and fixes: 
+Does Not Face Any Problem
+
+• Result:
+I Got My Gork Api Key At the End of This Task
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 4: Create a Pinecone account and get an API key
+
+
+• What I did:
+Went To app.pinecone.io and Logged in. Clicked On The Left menu And Created Api Keys. Copied The Api Keys and Paste It To The Txt File For Later Use
+
+• Settings or values used: 
+No Settings Or Values Were Used
+
+• Problems and fixes: 
+Faced no problem
+
+• Result: 
+And The End Of This Task I Was With My PIne cone Api Key
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 5: Create a Cloudflare account and get your Account ID and API token
+
+• What I did: 
+Went to dash.cloudflare.com and signed up. In the Cloudflare dashboard, went to the Workers AI page (it is under AI in the left
+menu), then clicked Use REST API. Click Created a Workers AI API Token. clicked Create API Token, then click Copy API Token. Pasted it into api_keys.txt next to CLOUDFLARE_API_TOKEN. On the same page, under Get Account ID, copied the value of Account ID and paste
+it into api_keys.txt next to CLOUDFLARE_ACCOUNT_ID
+
+• Settings or values used: 
+No Settings Were Used
+
+• Problems and fixes:
+Faced No Problem while Doing this
+
+• Result: 
+At The End I Was With My Cloudflare Account ID And Cloudflare Api Token
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Task 6: Open the notebook and set up the connections
+
+
+• What I did:
+ Went to colab.research.google.com, choosed File Upload notebook → , and uploaded the
+provided notebook. Click File Save a copy in Drive → and rename the copy to BSCS26081_ICT_Lab13.ipynb.
+
+• Settings or values used:
+ In section 2: replaced "YOUR_CLOUDFLARE_ACCOUNT_ID" with My Cloudflare
+Account ID and "YOUR_CLOUDFLARE_API_TOKEN" with My Cloudflare API token.
+• In section 2: checked that the model name in API_URL is @cf/baai/bge-large-en-v1.5, the
+model I selected in Task 5.
+• In section 3: replaced "pinecone api key here" with My Pinecone key.
+• In section 3: replaced the index name in both places (create_index(name=...) and
+pc.Index(...)) with rollno-chunk500. 
+• In section 4: replace "GROQ api key here" with My Groq key.
+
+• Problems and fixes: 
+Faced No Problem 
+
+• Result: 
+At The End Of This Task Placed All My Api Keys And Account Id's To The right Place
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 7: Pass the PDF and create the embeddings
+
+• What I did: 
+Runed the install cell and the imports cell. Waited until each one finishes.
+2. In section 1, runed the upload cell. Click Choose Files and selected the provided PDF.
+saw The "Text extracted successfully."
+3. In section 2, runed the chunking cell. Kept the default settings for now
+(chunk_size=500, chunk_overlap=50). 
+
+• Settings or values used: 
+No Additional Settings Or values were Used
+
+• Problems and fixes:
+Faced No Error
+
+• Result: 
+At The End I was Almost Done To My Task
+
+
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 8: Write your own system prompt
+
+• What I did:
+In this Task I Generated The System Prompt For chatbot containg all four factors of a good prompt
+• Who it is and what its job is.
+• What it must do with the PDF context it receives.
+• What rules it must follow (for example, what to do when the answer is not in the
+PDF).
+• How the answer should look (length, tone, format).
+
+
+• Settings or values used: 
+NO Additional Setting Or Values are Needed For This Task
+
+• Problems and fixes: 
+Faced No Problem
+
+• Result: 
+Finallay we have You Own Chat Bot
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 9: Create three indexes with different chunk settings
+
+
+• What I did: 
+In the chunking cell (section 2), changed chunk_size and chunk_overlap to the values
+in the table, then runed it. In the Pinecone cell (section 3), changed the index name in both places to the new
+name, then runed it to create the new index. Runed the upload cell to store the new chunks.• 
+
+Settings or values used: 
+200/20 rollno-chunk200
+500/50 rollno-chunk500
+1000/100 rollno-chunk1000
+
+• Problems and fixes: 
+Not Faced Any Problem
+
+• Result: 
+At The End We Changed The Indexes and The Chunk and Overlapping values
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 10: Test all three indexes with the same question
+
+
+• What I did: 
+Tested All The Values With The Same Question And Made Comparison of That Stored These Answers and made a Report File Of That
+
+• Settings or values used: 
+NO Additional settings Or Values are USed
+
+• Problems and fixes:
+Does Not Faced any Problem
+
+• Result: 
+At The End Of The TASk I was Ready WIth My REport File
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Task 11: Clean your notebook before sharing
+
+
+• What I did: 
+Replaced the Pinecone key with "YOUR_PINECONE_API_KEY".
+Replaced The	Groq key with "YOUR_GROQ_API_KEY".
+Replaced The Cloudflare API token with "YOUR_CLOUDFLARE_API_TOKEN".
+Replaced The Cloudflare Account ID with "YOUR_CLOUDFLARE_ACCOUNT_ID".
+Checked that no cell output displays a key.
+Saved the notebook with File Download Download .ipynb
+
+• Settings or values used: 
+NO Additional Settings Or Values Are Used
+
+• Problems and fixes: 
+Faced No Problem
+
+• Result: 
+At The End Of The Task I Cleared All My Api Keys From The File.
