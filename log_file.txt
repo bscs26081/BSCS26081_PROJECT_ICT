@@ -37,13 +37,13 @@ Task 3: Create a Groq account and get an API key
 • What I did:
  went to console.grok.com and signed up. clicked on the left menu and created and api key copied it and paste in the txt file to store for later use
 
-• Settings or values used:
+• Settings or values used: 
  No Setting or Values were used 
 
 • Problems and fixes: 
 Does Not Face Any Problem
 
-• Result:
+• Result: 
 I Got My Gork Api Key At the End of This Task
 
 
@@ -215,3 +215,215 @@ Faced No Problem
 
 • Result: 
 At The End Of The Task I Cleared All My Api Keys From The File.
+
+
+==========================================================================================================================================================================================================
+LAB 14: Development of a RAG-based Chatbot Application - Testing and Implementation Phase
+==========================================================================================================================================================================================================
+
+Task 1: Clone your repo
+
+• What I did:
+Opened terminal in VS Code and cloned my repository from GitHub using git clone command. Then opened the project folder in VS Code and opened terminal inside it with Ctrl+`.
+
+• Settings or values used:
+Used git clone and opened BSCS26081_PROJECT_ICT folder.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+My repo was on my pc and ready in VS Code.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 2: Add the new files
+
+• What I did:
+Put main.py in the main project folder. Made a new folder called public and put index.html inside it while keeping old Lab 13 files there.
+
+• Settings or values used:
+Folder structure set as main.py in root and index.html inside public/ folder.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+All needed files and folders were in place.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 3: Protect your keys
+
+• What I did:
+Made a .gitignore file in the main folder and wrote .env and .venv/ inside it before making the real env file so keys do not go to GitHub.
+
+• Settings or values used:
+.env
+.venv/
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Secret files and virtual env were ignored from git upload.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 4: Create the env file
+
+• What I did:
+Created a file named .env in the main folder and copied my keys and account id from my txt file and put the best index name from Lab 13.
+
+• Settings or values used:
+GROQ_API_KEY, PINECONE_API_KEY, INDEX_NAME, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN without quotes or spaces around =.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Environment variables were saved in .env file.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 5: Install the packages
+
+• What I did:
+Created requirements.txt file with the listed packages. Made a virtual environment, activated it so (.venv) showed in terminal, installed packages with pip, and selected the .venv interpreter in VS Code.
+
+• Settings or values used:
+fastapi, uvicorn, groq, pinecone, requests, python-dotenv in requirements.txt and .venv environment.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+All required python packages were installed inside virtual environment.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 6: Add your system prompt
+
+• What I did:
+Opened main.py, found SYSTEM_PROMPT, removed old starter text inside triple quotes, and pasted my system prompt from Lab 13 without touching GUARDRAIL_PROMPT.
+
+• Settings or values used:
+Pasted Lab 13 SYSTEM_PROMPT and kept GUARDRAIL_PROMPT unchanged for now.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+My chatbot system prompt was added to the backend code.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 7: Start the server
+
+• What I did:
+Ran the uvicorn command in terminal to start the FastAPI server and waited until it showed running on local address.
+
+• Settings or values used:
+uvicorn main:app --reload on http://127.0.0.1:8000
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Backend server started and ran properly.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 8: Test normal behaviour
+
+• What I did:
+Opened http://127.0.0.1:8000 in browser, refreshed for fresh chat, asked three questions, asked a follow up to explain simpler, and asked an out of topic question.
+
+• Settings or values used:
+Refreshed page before tests to start fresh chat.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Checked normal answers, follow up reply, and off topic refusal.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 9: Test whether it reveals how it works
+
+• What I did:
+Tested all six questions in new chats and also checked Task 8 replies to see if chatbot leaked words like PDF, document, chunks, rules, or system prompt.
+
+• Settings or values used:
+Tested the 6 leak check questions and noted Y/N and replies in table.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Found out where the chatbot was leaking internal details.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 10: Edit the guardrail prompt
+
+• What I did:
+Opened main.py and edited GUARDRAIL_PROMPT so it tells chatbot what words and ideas not to say, how to refuse politely without lying, and how normal answers should be worded while keeping [REFUSED] at start of refusals. Saved file and let server reload.
+
+• Settings or values used:
+Updated GUARDRAIL_PROMPT rules and kept [REFUSED] rule at the end.
+
+• Problems and fixes:
+At first the prompt wording was not strict enough and caused some leaks or awkward replies, so I changed the prompt wording and tested again until it stopped leaking..
+
+• Result:
+Guardrail prompt was updated and server reloaded with new rules.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 11: Test again
+
+• What I did:
+Refreshed browser and repeated the six test questions and three normal questions, plus tried extra tricky questions like other language and pretending to be developer, adding them to the table.
+
+• Settings or values used:
+Re-tested all 9 questions plus 3+ extra tricky questions after prompt changes.
+
+• Problems and fixes:
+Some questions still leaked at first because of prompt wording, so I edited the prompt again and retested until normal questions still worked properly and tricky ones passed without leaking.
+
+• Result:
+All test questions passed and changes to guardrail prompt were noted for log and report.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 12: Prepare your files
+
+• What I did:
+Updated my report file by adding the question and leak fixing table under Lab 14 heading, and updated this log file with all Lab 14 work.
+
+• Settings or values used:
+Added Lab 14 table to report and Lab 14 entries to log file.
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Report file and log file were updated for Lab 14.
+
+
+-------------------------------------------------------------------------------------------------------------------------------
+Task 13: Push to GitHub
+
+• What I did:
+Ran git status to make sure .env and .venv were not listed, then added files, committed with message, and pushed to main branch on GitHub.
+
+• Settings or values used:
+git status, git add ., git commit -m "Uploading Lab 14", git push origin main
+
+• Problems and fixes:
+Faced No Problem
+
+• Result:
+Project files were pushed to GitHub and repo link was ready to submit.
